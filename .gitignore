@@ -1,0 +1,175 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.venv.bak/
+env.bak/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+.cache
+nosetests.xml
+*.cover
+*.py,cover
+*.log
+.coverage.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# mypy / pyright / pyre type checker
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+pyrightconfig.json
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+debug.log
+
+# Selenium related
+# (WebDriver binaries and screenshots)
+chromedriver
+geckodriver
+screenshots/
+reports/
+test_screenshots/
+
+# MacOS / Linux / System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.old
+
+# =====================
+# Node.js / Frontend
+# =====================
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Next.js
+.next/
+out/
+.next/cache/
+
+# Production
+build/
+dist/
+
+# Testing
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# Turbopack
+.turbo/
+
+# =====================
+# Docker
+# =====================
+# Don't ignore docker-compose.yaml but ignore override files
+docker-compose.override.yml
+
+# =====================
+# Database
+# =====================
+# PostgreSQL data
+postgres/data/
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# Redis
+dump.rdb
+
+# =====================
+# Project Specific
+# =====================
+# Scraped data
+data/
+cache/
+scraped_contents.txt
+
+# AI worker outputs
+ai-worker/output/
+
+# Scraper outputs
+scraper/output/

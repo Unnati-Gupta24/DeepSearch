@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pika
+redis
+aio_pika
+psycopg[binary,pool]
+httpx
+python-dotenv
+aiohttp
+groq
+requests

@@ -1,0 +1,5 @@
+pika
+playwright==1.55.0
+psycopg[binary,pool]
+redis
+httpx
