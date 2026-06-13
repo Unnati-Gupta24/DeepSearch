@@ -1,6 +1,6 @@
-# DeepSer – Building My Own Perplexity Web Search
+# DeepSearch – Building My Own Perplexity Web Search
 
-DeepSer is a weekend system-design project where I built a **Perplexity-like web search engine** from scratch.  
+DeepSearch is a weekend system-design project where I built a **Perplexity-like web search engine** from scratch.  
 Given a user query, the system generates search queries using an LLM, fetches relevant web pages, scrapes and summarizes them using browser automation, and finally produces a structured AI-generated report.
 
 This project focuses on **async systems, browser-based scraping, queues, and AI pipelines**, and is built purely for learning and experimentation.
@@ -48,8 +48,8 @@ Concurrency is controlled using semaphores to limit the number of open tabs and 
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone 
-cd DeepSer
+git clone https://github.com/Unnati-Gupta24/DeepSearch.git
+cd DeepSearch
 ```
 
 ### 2️⃣ Create a .env File
